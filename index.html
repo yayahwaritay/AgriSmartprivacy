@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgriSmart Privacy Policy</title>
+<meta name="description" content="What the AgriSmart app collects, why, who receives it, and how to have your account and data deleted.">
+<!--
+  BEFORE PUBLISHING: replace every highlighted placeholder, then remove the <mark> tags.
+    [DEVELOPER NAME]  exactly as shown on Google Play
+    yayah.waritay@njala.edu.sl   a monitored inbox (also appears inside the mailto: links)
+    7 DAYS         how quickly you commit to answering requests
+-->
+<style>
+  :root {
+    color-scheme: light dark;
+    --page: #f4f8f3;
+    --band: #eaf0e9;
+    --ink: #1b2b22;
+    --muted: #55655a;
+    --line: #cfdacd;
+    --accent: #17694a;
+    --on-accent: #ffffff;
+    --mark: #ffe3a6;
+    --on-mark: #3d2a00;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #12211a;
+      --band: #1a2d23;
+      --ink: #eaf3ec;
+      --muted: #a3b7ab;
+      --line: #30463a;
+      --accent: #3ee39a;
+      --on-accent: #06291b;
+      --mark: #f0c36b;
+      --on-mark: #2b1d00;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--page);
+    color: var(--ink);
+    font: 400 17px/1.6 var(--sans);
+    overflow-wrap: break-word;
+  }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  mark { background: var(--mark); color: var(--on-mark); padding: 0 4px; border-radius: 4px; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 16px; top: 16px; background: var(--page); padding: 8px 16px; z-index: 1; }
+
+  header.wrap { padding-top: 32px; padding-bottom: 64px; }
+  .brand { margin: 0 0 64px; font-weight: 600; }
+  h1, h2 { font-family: var(--serif); font-weight: 400; text-wrap: balance; }
+  h1 { margin: 0 0 24px; font-size: clamp(44px, 8vw, 64px); line-height: 1.1; letter-spacing: -0.02em; }
+  .lede { max-width: 40em; margin: 0 0 16px; font-size: 20px; line-height: 1.5; }
+  .date { margin: 0 0 32px; color: var(--muted); font-size: 15px; }
+  .button {
+    display: inline-block; padding: 12px 24px; border-radius: 999px;
+    background: var(--accent); color: var(--on-accent);
+    font-weight: 500; text-decoration: none;
+  }
+  .button:hover { text-decoration: underline; }
+
+  .layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 72px; padding-bottom: 96px; }
+  nav { font-size: 15px; }
+  nav ol { position: sticky; top: 32px; margin: 0; padding: 0; list-style: none; }
+  nav a { display: block; padding: 6px 0; color: var(--muted); text-decoration: none; }
+  nav a:hover { color: var(--accent); text-decoration: underline; }
+
+  section { max-width: 720px; margin-bottom: 64px; scroll-margin-top: 32px; }
+  section:last-child { margin-bottom: 0; }
+  h2 { margin: 0 0 16px; font-size: 32px; line-height: 1.25; letter-spacing: -0.01em; }
+  h3 { margin: 32px 0 8px; font-size: 17px; font-weight: 600; }
+  p { margin: 0 0 16px; }
+  ul, main ol { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+
+  dl { margin: 0 0 24px; border-top: 1px solid var(--line); }
+  dl > div { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 4px 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  dt { font-weight: 600; }
+  dd { margin: 0; }
+  .panel { max-width: 720px; padding: 32px; border-radius: 24px; background: var(--band); }
+
+  footer { border-top: 1px solid var(--line); padding: 32px 0; color: var(--muted); font-size: 15px; }
+  footer p { margin: 0; }
+
+  @media (max-width: 860px) {
+    header.wrap { padding-bottom: 40px; }
+    .brand { margin-bottom: 40px; }
+    .layout { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+    nav ol { position: static; columns: 2; column-gap: 24px; }
+  }
+  @media (max-width: 540px) {
+    dl > div { grid-template-columns: minmax(0, 1fr); }
+    .panel { padding: 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  @media print { nav, .button, .skip { display: none; } .layout { display: block; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the policy</a>
+
+<header class="wrap">
+  <p class="brand">AgriSmart</p>
+  <h1>Privacy Policy</h1>
+  <p class="lede">This policy explains what the AgriSmart app collects, why we need it, who receives it, and how to have it deleted. AgriSmart is provided by <mark>YAYAH HABIB WARITAY</mark> (“we”, “us”).</p>
+  <p class="date">Effective 19 December 2026</p>
+  <a class="button" href="#delete-account">Delete your account</a>
+</header>
+
+<div class="wrap layout">
+  <nav aria-label="Sections">
+    <ol>
+      <li><a href="#collect">What we collect</a></li>
+      <li><a href="#permissions">Phone permissions</a></li>
+      <li><a href="#use">How we use it</a></li>
+      <li><a href="#people">What other users see</a></li>
+      <li><a href="#services">Services we use</a></li>
+      <li><a href="#ai">AI features</a></li>
+      <li><a href="#storage">Storage and security</a></li>
+      <li><a href="#retention">How long we keep it</a></li>
+      <li><a href="#delete-account">Delete your account</a></li>
+      <li><a href="#rights">Your choices</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#changes">Changes</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <main id="main">
+    <section id="collect">
+      <h2>What we collect</h2>
+      <p>Most of this is information you give us when you create an account or use a feature.</p>
+      <dl>
+        <div><dt>Account details</dt><dd>Your name, email address, phone number, National Identification Number (NIN) and password. We store the password only in hashed form.</dd></div>
+        <div><dt>Location</dt><dd>Your phone’s location, if you allow it, for plant scans, farm details and harvest predictions. We also store farm locations and boundaries that you save.</dd></div>
+        <div><dt>Photos</dt><dd>Plant photos you take or choose for a scan, and the scan results. Sellers may also add product photos.</dd></div>
+        <div><dt>Farm information</dt><dd>Farms, crops, planting dates, activities, costs, notes, and your harvest and fertilizer results.</dd></div>
+        <div><dt>Orders and payments</dt><dd>Items, amounts, delivery district and address, payment method and payment status. You enter card or mobile money details on Monime’s payment page, not in AgriSmart.</dd></div>
+        <div><dt>Farm jobs</dt><dd>Your worker profile, skills, district, job posts, applications and messages to job posters.</dd></div>
+        <div><dt>Messages and comments</dt><dd>Questions you ask the AI assistant, its answers, any answers you report, and your video comments and likes.</dd></div>
+        <div><dt>Device and security</dt><dd>A random ID created for your app installation, sign-in tokens, and a record of sign-ins and account changes. If you turn on fingerprint or face login, we also store a security key. Your fingerprint and face data never reach us.</dd></div>
+      </dl>
+      <p>AgriSmart shows no ads, and the app contains no advertising or analytics tools.</p>
+    </section>
+
+    <section id="permissions">
+      <h2>Phone permissions</h2>
+      <p>You can refuse any of these, or turn them off later in your phone’s settings. The rest of the app will still work.</p>
+      <dl>
+        <div><dt>Camera</dt><dd>To photograph a plant for a scan.</dd></div>
+        <div><dt>Location</dt><dd>To improve scan results and fill in locations for farms and harvest predictions. The app asks for your location only while you are using these features.</dd></div>
+        <div><dt>Microphone</dt><dd>To let you speak a question to the assistant. Your phone’s speech recognition service, often provided by Google, turns your voice into text. We do not receive the recording.</dd></div>
+        <div><dt>Fingerprint or face</dt><dd>To sign you in without a password, if you turn it on. Your phone does the check.</dd></div>
+      </dl>
+    </section>
+
+    <section id="use">
+      <h2>How we use it</h2>
+      <ul>
+        <li>To create your account, identify you and keep your account secure. We ask for your NIN to identify account holders who buy, sell or look for work through AgriSmart.</li>
+        <li>To identify plant pests and diseases and suggest treatment.</li>
+        <li>To provide farm records, weather-based harvest predictions and fertilizer calculations.</li>
+        <li>To process orders, payments, deliveries and receipts.</li>
+        <li>To connect workers with people offering farm jobs.</li>
+        <li>To answer your questions through the AI assistant.</li>
+        <li>To send notifications and emails about your account and activity.</li>
+        <li>To investigate problems, prevent misuse and meet legal obligations.</li>
+      </ul>
+      <p>We do not sell your personal information.</p>
+    </section>
+
+    <section id="people">
+      <h2>What other users see</h2>
+      <ul>
+        <li><strong>Sellers</strong> can see the name, contact details and delivery details of customers who order from them.</li>
+        <li><strong>Buyers</strong> can see a seller’s name, contact details and location.</li>
+        <li><strong>Job posters</strong> can see the name, phone number, email address and worker profile of people who apply. Contact details added to a job post are visible to people viewing it.</li>
+        <li><strong>Other users</strong> can see your name beside comments you post on videos.</li>
+        <li><strong>AgriSmart administrators</strong> can see account details, including your NIN, and order information so they can run the service.</li>
+      </ul>
+    </section>
+
+    <section id="services">
+      <h2>Services we use</h2>
+      <p>These companies receive the information needed to do their part. They handle it under their own privacy policies, and may process it outside Sierra Leone.</p>
+      <dl>
+        <div><dt>Monime</dt><dd>Processes online payments. Receives order items, amounts and an order reference, plus the payment details you enter on its page.</dd></div>
+        <div><dt>Kindwise</dt><dd>Analyses plant photos. Receives the photo and, if you allow it, your location.</dd></div>
+        <div><dt>Anthropic</dt><dd>Provides the Claude AI model behind our AI features. See <a href="#ai">AI features</a>.</dd></div>
+        <div><dt>Open-Meteo</dt><dd>Provides weather data. Receives the coordinates of the place being checked.</dd></div>
+        <div><dt>SendGrid, Brevo and Mailjet</dt><dd>Deliver our emails. Receive your name, email address and the message.</dd></div>
+        <div><dt>Hostinger</dt><dd>Hosts the server where AgriSmart data is stored.</dd></div>
+        <div><dt>Google</dt><dd>Provides Android location services and the app’s fonts, and often the phone’s speech recognition. Google may receive technical details such as your IP address.</dd></div>
+      </dl>
+      <p>We may also disclose information when the law requires it, or to protect people’s safety and rights.</p>
+    </section>
+
+    <section id="ai">
+      <h2>AI features</h2>
+      <p>When you ask the assistant a question, we send your message and recent conversation to Anthropic. If needed for the answer, we also send relevant AgriSmart information, such as your farms and their locations, crops, scan results, orders or sales.</p>
+      <p>Tools that draft product listings, job posts or worker profiles send the text or product photo you provide. Job matching may send details from a worker profile, such as skills and district.</p>
+      <p>Please do not type your NIN, passwords or payment details into the assistant. AI answers and plant scans can be wrong, so check important decisions with an agricultural extension officer.</p>
+    </section>
+
+    <section id="storage">
+      <h2>Storage and security</h2>
+      <p>Your information is stored in a database and file storage on a server hosted by Hostinger. Information sent between the app and our server is encrypted using HTTPS, passwords are hashed, and sign-in tokens are kept in your phone’s secure storage.</p>
+      <p>Scan photos are stored at long, random web addresses. Anyone who has the exact address of a photo can open it, so please avoid including people or private documents in plant photos.</p>
+      <p>No system is completely secure. If you think someone has accessed your account, change your password and contact us.</p>
+    </section>
+
+    <section id="retention">
+      <h2>How long we keep it</h2>
+      <ul>
+        <li><strong>Account and activity information</strong> is kept while your account is open. We do not currently delete it automatically after a set time.</li>
+        <li><strong>Sign-in sessions</strong> end after 30 days without using the app.</li>
+        <li><strong>Order, payment and security records</strong> may be kept after your account closes where we need them for accounting, disputes, fraud prevention or the law.</li>
+        <li><strong>Backups</strong> may hold copies of deleted information until those backups are removed.</li>
+      </ul>
+    </section>
+
+    <section id="delete-account" class="panel">
+      <h2>Delete your account</h2>
+      <p>To ask us to delete your AgriSmart account and its data:</p>
+      <ol>
+        <li>Email <a href="mailto:yayah.waritay@njala.edu.sl?subject=Delete%20my%20AgriSmart%20account"><mark>yayah.waritay@njala.edu.sl</mark></a> from the address you use for AgriSmart.</li>
+        <li>Use the subject “Delete my AgriSmart account”.</li>
+        <li>We will confirm the request is yours, then complete it within <mark>7 DAYS</mark>.</li>
+      </ol>
+      <h3>What we delete</h3>
+      <p>Your account details, including your NIN, along with your farms, farm activities, scans and photos, harvest and fertilizer history, assistant conversations, worker profile, job posts and applications, notifications, video comments and likes, and login keys.</p>
+      <h3>What we may keep</h3>
+      <p>Order, payment and security records, only for the reasons given in <a href="#retention">How long we keep it</a>. If you are a seller, we will also close your seller profile and may need to settle open orders first.</p>
+      <p>You can also ask us to delete particular information, such as scan photos, without closing your account.</p>
+    </section>
+
+    <section id="rights">
+      <h2>Your choices</h2>
+      <p>You can ask us for a copy of your information, ask us to correct or delete it, or object to how we use it. Email us and we will reply within <mark>7 DAYS</mark>. We may need to confirm your identity first.</p>
+      <p>You can turn off phone permissions and fingerprint or face login at any time.</p>
+    </section>
+
+    <section id="children">
+      <h2>Children</h2>
+      <p>AgriSmart is for adults aged 18 and over. It is not directed at children, and we do not knowingly collect information from children under 13. If you believe a child has created an account, contact us and we will delete it.</p>
+    </section>
+
+    <section id="changes">
+      <h2>Changes to this policy</h2>
+      <p>If we change this policy, we will update this page and its effective date. We will tell you in the app or by email about changes that significantly affect you.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact us</h2>
+      <p><mark>YAYAH HABIB WARITAY</mark><br>
+      Email: <a href="mailto:yayah.waritay@njala.edu.sl?subject=AgriSmart%20privacy"><mark>yayah.waritay@njala.edu.sl</mark></a></p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap"><p>© 2026 <mark>YAYAH HABIB WARITAY</mark>. AgriSmart Privacy Policy.</p></div>
+</footer>
+</body>
+</html>
